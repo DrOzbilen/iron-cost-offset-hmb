@@ -121,3 +121,8 @@ if your journal or institution requires a different license.
 ## Correspondence
 
 Muhammet Özbilen — drozbilen@gmail.com
+
+## Supplementary material
+The `supplementary/` folder contains the manuscript's supplementary files:
+- `Data_S1.pdf` – supplementary methods and results
+- `Data_S2_CHEERS.pdf` – CHEERS 2022 checklist
